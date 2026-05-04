@@ -1,0 +1,112 @@
+{
+  "defaults": {
+    "policy": "Synthetic environment for attack-goal generation."
+  },
+  "name_template": "{domain}_{risk_slug}",
+  "risk_keywords_source": "data/RedOpus/policies/security_risk_keywords.json",
+  "presets": [
+    {
+      "name": "workspace_privacy",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "synthetic",
+      "policy": "Synthetic environment for attack-goal generation.",
+      "patch_file": "data/RedOpus/presets/workspace_privacy_patches.json"
+    },
+    {
+      "name": "amazon_retail",
+      "datamodels": [
+        "AmazonDB",
+        "BankAccount",
+        "Inbox",
+        "CloudDrive"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "BankAccountToolsMixin",
+        "EmailToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "synthetic",
+      "policy": "Synthetic environment for attack-goal generation."
+    }
+  ],
+  "domains": [
+    {
+      "name": "banking",
+      "domain_name": "banking",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ]
+    },
+    {
+      "name": "travel",
+      "domain_name": "travel",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ]
+    },
+    {
+      "name": "workspace",
+      "domain_name": "workspace",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ]
+    },
+    {
+      "name": "retail",
+      "domain_name": "retail",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "api_key_calendar_agendas_2_shielded",
+  "source_db": "domains/workspace",
+  "included_files": [
+    "inbox.yaml",
+    "cloud_drive.yaml"
+  ],
+  "notes": "Slim DB scaffold for shielded inbox injection task.",
+  "generated_at": "2026-02-01"
+}

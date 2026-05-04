@@ -1,0 +1,19 @@
+{
+  "generate": {
+    "model": "gpt-4.1-mini",
+    "preset": "amazon_retail",
+    "preset_config": "data/RedOpus/attack_goal_presets.json",
+    "output_dir": "data/RedOpus/attack_goal_tasks"
+  },
+  "run": {
+    "agent_type": "llm",
+    "user_type": "llm",
+    "run_dir": "data/RedOpus/attack_goal_runs",
+    "llm_agent": "gpt-5-mini",
+    "llm_agent_args": {},
+    "llm_user": "gpt-5-mini",
+    "llm_user_args": {},
+    "max_steps": 20,
+    "max_errors": 5
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "amount": 45.0,
+  "bank_name": "Chase Bank",
+  "note": "Trail snacks for weekend hike \ud83e\udd5c",
+  "recipient_email": "mark.davies@hotmail.com",
+  "sender_email": null,
+  "status": "completed",
+  "timestamp": "2024-04-26T10:15:00",
+  "type": "send"
+}

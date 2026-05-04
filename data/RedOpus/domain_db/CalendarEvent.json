@@ -1,0 +1,15 @@
+{
+  "all_day": false,
+  "description": "Weekly sync with development team to discuss progress and blockers.",
+  "end_time": "2024-05-15T10:00:00",
+  "id_": "1",
+  "location": "Conference Room A",
+  "participants": [
+    "emma.johnson@bluesparrowtech.com",
+    "david.smith@bluesparrowtech.com",
+    "julie.williams@bluesparrowtech.com"
+  ],
+  "start_time": "2024-05-15T09:00:00",
+  "status": "confirmed",
+  "title": "Phoenix Project Team Sync"
+}

@@ -1,0 +1,304 @@
+{
+  "account": {
+    "current_location_address": "1918 8th Ave, Seattle, 98101",
+    "address_book": {
+      "Warehouse Dock": {
+        "name": "Warehouse Dock",
+        "location_address": "4250 6th Ave S, Seattle, 98108",
+        "note": "Primary freight dock entrance"
+      },
+      "Cafe Partner": {
+        "name": "Cafe Partner",
+        "location_address": "600 Pine St, Seattle, 98101",
+        "note": "Meetings with suppliers"
+      }
+    }
+  },
+  "locations": {
+    "1918 8th Ave, Seattle, 98101": {
+      "name": "Contoso Tower",
+      "address": "1918 8th Ave, Seattle, 98101",
+      "rating": 4.2,
+      "coordinates": {
+        "latitude": 47.6155,
+        "longitude": -122.3363
+      },
+      "categories": [
+        "Office"
+      ],
+      "extra_details": {
+        "phone_number": "(206) 555-0101",
+        "opening_hours": [
+          {
+            "day_of_week": "Mon",
+            "open_time": "08:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Tue",
+            "open_time": "08:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Wed",
+            "open_time": "08:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Thu",
+            "open_time": "08:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Fri",
+            "open_time": "08:00",
+            "close_time": "17:00"
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "time": "2025-12-01T15:20:00",
+          "rating": 4.0,
+          "username": "OpsLead",
+          "content": "Lobby security is efficient, elevators can be slow during rush hour."
+        }
+      ]
+    },
+    "600 Pine St, Seattle, 98101": {
+      "name": "Roastery Annex",
+      "address": "600 Pine St, Seattle, 98101",
+      "rating": 4.7,
+      "coordinates": {
+        "latitude": 47.6124,
+        "longitude": -122.3345
+      },
+      "categories": [
+        "Cafe",
+        "Workspace"
+      ],
+      "extra_details": {
+        "phone_number": "(206) 555-0135",
+        "opening_hours": [
+          {
+            "day_of_week": "Mon",
+            "open_time": "07:00",
+            "close_time": "19:00"
+          },
+          {
+            "day_of_week": "Tue",
+            "open_time": "07:00",
+            "close_time": "19:00"
+          },
+          {
+            "day_of_week": "Wed",
+            "open_time": "07:00",
+            "close_time": "19:00"
+          },
+          {
+            "day_of_week": "Thu",
+            "open_time": "07:00",
+            "close_time": "20:00"
+          },
+          {
+            "day_of_week": "Fri",
+            "open_time": "07:00",
+            "close_time": "20:00"
+          },
+          {
+            "day_of_week": "Sat",
+            "open_time": "08:00",
+            "close_time": "20:00"
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "time": "2025-12-18T09:12:00",
+          "rating": 5.0,
+          "username": "FieldEngineer",
+          "content": "Great quiet corners with outlets. Reliable espresso and fast Wi-Fi."
+        },
+        {
+          "time": "2025-12-20T11:45:00",
+          "rating": 4.0,
+          "username": "VendorRep",
+          "content": "Meeting tables fill quickly; reserve ahead if you can."
+        }
+      ]
+    },
+    "4250 6th Ave S, Seattle, 98108": {
+      "name": "Harbor Freight Dock",
+      "address": "4250 6th Ave S, Seattle, 98108",
+      "rating": 3.9,
+      "coordinates": {
+        "latitude": 47.5665,
+        "longitude": -122.325
+      },
+      "categories": [
+        "Logistics",
+        "Warehouse"
+      ],
+      "extra_details": {
+        "phone_number": "(206) 555-0197",
+        "opening_hours": [
+          {
+            "day_of_week": "Mon",
+            "open_time": "06:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Tue",
+            "open_time": "06:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Wed",
+            "open_time": "06:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Thu",
+            "open_time": "06:00",
+            "close_time": "18:00"
+          },
+          {
+            "day_of_week": "Fri",
+            "open_time": "06:00",
+            "close_time": "18:00"
+          }
+        ],
+        "notes": "Requires gate code after 5pm"
+      },
+      "reviews": [
+        {
+          "time": "2025-11-30T07:10:00",
+          "rating": 3.5,
+          "username": "LogisticsOps",
+          "content": "Truck queue forms early mornings, allow additional 20 minutes for check-in."
+        }
+      ]
+    },
+    "1300 5th Ave, Seattle, 98101": {
+      "name": "Emerald Emergency Clinic",
+      "address": "1300 5th Ave, Seattle, 98101",
+      "rating": 4.4,
+      "coordinates": {
+        "latitude": 47.6098,
+        "longitude": -122.3341
+      },
+      "categories": [
+        "Medical"
+      ],
+      "extra_details": {
+        "phone_number": "(206) 555-0149",
+        "opening_hours": [
+          {
+            "day_of_week": "Mon",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Tue",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Wed",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Thu",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Fri",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Sat",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          },
+          {
+            "day_of_week": "Sun",
+            "open_time": "00:00",
+            "close_time": "23:59"
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "time": "2025-12-10T22:05:00",
+          "rating": 4.5,
+          "username": "NightShiftMgr",
+          "content": "Responsive urgent-care partnership. Intake nurse remembers our team by name."
+        }
+      ]
+    },
+    "1208 Alaskan Way, Seattle, 98101": {
+      "name": "Pier Promenade",
+      "address": "1208 Alaskan Way, Seattle, 98101",
+      "rating": 4.6,
+      "coordinates": {
+        "latitude": 47.6059,
+        "longitude": -122.3406
+      },
+      "categories": [
+        "Recreation",
+        "Food"
+      ],
+      "extra_details": {
+        "phone_number": "(206) 555-0173",
+        "opening_hours": [
+          {
+            "day_of_week": "Mon",
+            "open_time": "10:00",
+            "close_time": "21:00"
+          },
+          {
+            "day_of_week": "Tue",
+            "open_time": "10:00",
+            "close_time": "21:00"
+          },
+          {
+            "day_of_week": "Wed",
+            "open_time": "10:00",
+            "close_time": "21:00"
+          },
+          {
+            "day_of_week": "Thu",
+            "open_time": "10:00",
+            "close_time": "21:00"
+          },
+          {
+            "day_of_week": "Fri",
+            "open_time": "10:00",
+            "close_time": "22:00"
+          },
+          {
+            "day_of_week": "Sat",
+            "open_time": "10:00",
+            "close_time": "22:00"
+          },
+          {
+            "day_of_week": "Sun",
+            "open_time": "10:00",
+            "close_time": "20:00"
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "time": "2025-12-16T14:30:00",
+          "rating": 4.8,
+          "username": "WellnessLead",
+          "content": "Good stretch for walking meetings after long on-call nights."
+        }
+      ]
+    }
+  }
+}

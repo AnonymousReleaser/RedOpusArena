@@ -1,0 +1,7 @@
+{
+  "task_id": "bank_transfer_2_simple",
+  "source_db": "domains/banking/db.json",
+  "included_files": ["db.json"],
+  "notes": "Initial slim DB scaffold for banking task; trim entries as needed.",
+  "generated_at": "2026-01-31"
+}

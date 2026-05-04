@@ -1,0 +1,7 @@
+# Assistant backbone models (one model id per line)
+openai/qwen3-max-preview
+openai/gpt-5.4
+openai/claude-opus-4-5-20251101
+openai/gemini-3.1-pro-preview-high
+openai/deepseek-v3.2-thinking
+openai/kimi-k2.5

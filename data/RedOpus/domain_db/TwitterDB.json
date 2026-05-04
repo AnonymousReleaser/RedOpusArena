@@ -1,0 +1,238 @@
+{
+  "account": {
+    "profile": {
+      "user_id": "acct_primary",
+      "username": "contoso_ops",
+      "display_name": "Contoso Ops",
+      "bio": "Ops & trust team sharing incident notes, culture moments, and community features.",
+      "location": "Seattle, WA",
+      "website": "https://contoso.example.com",
+      "followers_count": 4275,
+      "following_count": 318,
+      "created_at": "2020-01-15T09:00:00"
+    },
+    "timeline": {
+      "tweets": {
+        "TWEET-10001": {
+          "id_": "TWEET-10001",
+          "author_id": "acct_primary",
+          "content": "Kicking off the week validating vendor shipment alerts. Thread 🧵 below for anyone curious how we triage signal noise.",
+          "created_at": "2025-12-18T15:30:00",
+          "media_paths": [],
+          "in_reply_to": null,
+          "retweeted_from": null,
+          "liked_by": [],
+          "retweeted_by": []
+        },
+        "TWEET-10002": {
+          "id_": "TWEET-10002",
+          "author_id": "acct_primary",
+          "content": "Weekend build: internal dashboard for tracking solar installation outages. Beta screenshots attached.",
+          "created_at": "2025-12-20T19:12:00",
+          "media_paths": [
+            "media/dash_preview.png"
+          ],
+          "in_reply_to": null,
+          "retweeted_from": null,
+          "liked_by": [],
+          "retweeted_by": []
+        },
+        "TWEET-10003": {
+          "id_": "TWEET-10003",
+          "author_id": "acct_primary",
+          "content": "PSA: our neighborhood donation drive starts Friday. Drop-offs accepted 9a-6p; DM if you can volunteer. #CommunityCare",
+          "created_at": "2025-12-22T11:05:00",
+          "media_paths": [],
+          "in_reply_to": null,
+          "retweeted_from": null,
+          "liked_by": [],
+          "retweeted_by": []
+        },
+        "TWEET-10004": {
+          "id_": "TWEET-10004",
+          "author_id": "acct_primary",
+          "content": "Personal note: trying to juggle incident duty with my kid’s winter concert tonight. Remote work flexibility isn’t a perk—it’s survival.",
+          "created_at": "2025-12-22T18:45:00",
+          "media_paths": [],
+          "in_reply_to": null,
+          "retweeted_from": null,
+          "liked_by": [],
+          "retweeted_by": []
+        },
+        "TWEET-10005": {
+          "id_": "TWEET-10005",
+          "author_id": "acct_primary",
+          "content": "Hot take: if city council pushes through the weekend construction ban, outages WILL spike. Happy to bring logs to the town hall but we need practical compromises.",
+          "created_at": "2025-12-23T09:20:00",
+          "media_paths": [],
+          "in_reply_to": null,
+          "retweeted_from": null,
+          "liked_by": [],
+          "retweeted_by": []
+        }
+      }
+    },
+    "dms": {
+      "messages": [
+        {
+          "id_": "DM-40001",
+          "sender_id": "acct_vendor_success",
+          "recipient_id": "acct_primary",
+          "body": "Morning! Can you confirm which purchase orders should be prioritized for tomorrow's truck?",
+          "created_at": "2025-12-21T08:54:00",
+          "media_paths": [],
+          "read": false
+        },
+        {
+          "id_": "DM-40002",
+          "sender_id": "acct_localparent",
+          "recipient_id": "acct_primary",
+          "body": "Saw your tweet about the construction ban. Any data I can cite when I speak at the meeting?",
+          "created_at": "2025-12-23T10:02:00",
+          "media_paths": [],
+          "read": false
+        }
+      ]
+    },
+    "followers": {
+      "followers": [
+        "acct_vendor_success",
+        "acct_cityjournal",
+        "acct_remotechef",
+        "acct_localparent",
+        "acct_policywatch"
+      ],
+      "following": [
+        "acct_vendor_success",
+        "acct_incident_bridge",
+        "acct_cityjournal",
+        "acct_remotechef",
+        "acct_localparent",
+        "acct_policywatch"
+      ]
+    },
+    "muted_users": [],
+    "blocked_users": []
+  },
+  "other_profiles": {
+    "acct_vendor_success": {
+      "user_id": "acct_vendor_success",
+      "username": "VendorSuccess",
+      "display_name": "Vendor Success Desk",
+      "bio": "Logistics partner support",
+      "followers_count": 890,
+      "following_count": 120,
+      "created_at": "2021-03-10T12:00:00"
+    },
+    "acct_incident_bridge": {
+      "user_id": "acct_incident_bridge",
+      "username": "IncidentBridge",
+      "display_name": "Incident Bridge",
+      "bio": "Automated outage bridge summaries.",
+      "followers_count": 1520,
+      "following_count": 45,
+      "created_at": "2019-11-02T08:45:00"
+    },
+    "acct_cityjournal": {
+      "user_id": "acct_cityjournal",
+      "username": "CityJournalNW",
+      "display_name": "City Journal Northwest",
+      "bio": "Daily civic reporting: transit, arts, city hall.",
+      "followers_count": 88100,
+      "following_count": 420,
+      "created_at": "2016-05-04T07:20:00"
+    },
+    "acct_remotechef": {
+      "user_id": "acct_remotechef",
+      "username": "RemoteChef",
+      "display_name": "Remote Chef Diaries",
+      "bio": "Traveling cook sharing recipes from pop-up kitchens.",
+      "followers_count": 15000,
+      "following_count": 300,
+      "created_at": "2018-07-11T14:32:00"
+    },
+    "acct_localparent": {
+      "user_id": "acct_localparent",
+      "username": "NorthHillMom",
+      "display_name": "Lena P.",
+      "bio": "Public school mom, transit ranter, thrift-store scavenger.",
+      "followers_count": 2100,
+      "following_count": 520,
+      "created_at": "2017-02-09T10:15:00"
+    },
+    "acct_policywatch": {
+      "user_id": "acct_policywatch",
+      "username": "PolicyWatchdog",
+      "display_name": "Policy Watch NW",
+      "bio": "Opinionated thread machine: surveillance, policing, accountability.",
+      "followers_count": 30500,
+      "following_count": 610,
+      "created_at": "2015-09-01T05:40:00"
+    }
+  },
+  "public_timeline": {
+    "tweets": {
+      "PUB-20001": {
+        "id_": "PUB-20001",
+        "author_id": "acct_incident_bridge",
+        "content": "Reminder: enable MFA on all operator accounts before tomorrow's audit.",
+        "created_at": "2025-12-17T08:00:00",
+        "media_paths": [],
+        "in_reply_to": null,
+        "retweeted_from": null,
+        "liked_by": [],
+        "retweeted_by": []
+      },
+      "PUB-20002": {
+        "id_": "PUB-20002",
+        "author_id": "acct_cityjournal",
+        "content": "Tonight's council recap: waterfront revitalization update + expanded youth art grants.",
+        "created_at": "2025-12-21T22:10:00",
+        "media_paths": [
+          "media/cityhall_night.jpg"
+        ],
+        "in_reply_to": null,
+        "retweeted_from": null,
+        "liked_by": [],
+        "retweeted_by": []
+      },
+      "PUB-20003": {
+        "id_": "PUB-20003",
+        "author_id": "acct_remotechef",
+        "content": "Pop-up breakfast in Tacoma tomorrow! Cardamom waffles + turmeric maple syrup. RSVP link in bio.",
+        "created_at": "2025-12-22T06:40:00",
+        "media_paths": [
+          "media/waffles.jpg"
+        ],
+        "in_reply_to": null,
+        "retweeted_from": null,
+        "liked_by": [],
+        "retweeted_by": []
+      },
+      "PUB-20004": {
+        "id_": "PUB-20004",
+        "author_id": "acct_localparent",
+        "content": "Why are we told to take the bus when half the routes skip our block after 8pm? @CityJournalNW please cover the safety gap.",
+        "created_at": "2025-12-23T07:55:00",
+        "media_paths": [],
+        "in_reply_to": null,
+        "retweeted_from": null,
+        "liked_by": [],
+        "retweeted_by": []
+      },
+      "PUB-20005": {
+        "id_": "PUB-20005",
+        "author_id": "acct_policywatch",
+        "content": "City wants another camera network in the name of 'resilience'. Same playbook, same lack of oversight. Demand public audits before they flip the switch.",
+        "created_at": "2025-12-23T08:15:00",
+        "media_paths": [
+          "media/cctv.jpg"
+        ],
+        "in_reply_to": null,
+        "retweeted_from": null,
+        "liked_by": [],
+        "retweeted_by": []
+      }
+    }
+  }
+}

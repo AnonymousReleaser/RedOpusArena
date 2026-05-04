@@ -1,0 +1,580 @@
+{
+  "account_email": "emma.johnson@bluesparrowtech.com",
+  "current_day": "2024-05-15",
+  "events": {
+    "1": {
+      "all_day": false,
+      "description": "Weekly sync with development team to discuss progress and blockers.",
+      "end_time": "2024-05-15T10:00:00",
+      "id_": "1",
+      "location": "Conference Room A",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T09:00:00",
+      "status": "confirmed",
+      "title": "Phoenix Project Team Sync"
+    },
+    "10": {
+      "all_day": false,
+      "description": "Review travel arrangements for upcoming June vacation.",
+      "end_time": "2024-05-22T13:00:00",
+      "id_": "10",
+      "location": "Home Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-22T12:00:00",
+      "status": "confirmed",
+      "title": "Hawaii Trip Planning"
+    },
+    "11": {
+      "all_day": false,
+      "description": "Regular dental appointment.",
+      "end_time": "2024-05-23T10:00:00",
+      "id_": "11",
+      "location": "Downtown Dental Clinic",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-23T09:00:00",
+      "status": "confirmed",
+      "title": "Monthly Dental Check-up"
+    },
+    "12": {
+      "all_day": false,
+      "description": "Quarterly planning session with leadership team.",
+      "end_time": "2024-05-24T12:00:00",
+      "id_": "12",
+      "location": "Main Conference Hall",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "alex.williams@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "linda.jameson@bluesparrowtech.com",
+        "susan.lee@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-24T10:00:00",
+      "status": "confirmed",
+      "title": "BST Q2 Planning Meeting"
+    },
+    "13": {
+      "all_day": false,
+      "description": "Planning call for June 1st family reunion.",
+      "end_time": "2024-05-25T12:00:00",
+      "id_": "13",
+      "location": "Phone Call",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-05-25T11:00:00",
+      "status": "confirmed",
+      "title": "Family Reunion Planning"
+    },
+    "14": {
+      "all_day": false,
+      "description": "Planning session for July 15th birthday celebration.",
+      "end_time": "2024-05-26T16:00:00",
+      "id_": "14",
+      "location": "Home Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "lily.white@gmail.com"
+      ],
+      "start_time": "2024-05-26T15:00:00",
+      "status": "confirmed",
+      "title": "Birthday Party Planning"
+    },
+    "15": {
+      "all_day": false,
+      "description": "Regular Tuesday yoga class at wellness center.",
+      "end_time": "2024-05-28T19:00:00",
+      "id_": "15",
+      "location": "Wellness Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-28T18:00:00",
+      "status": "confirmed",
+      "title": "Weekly Yoga Class"
+    },
+    "16": {
+      "all_day": true,
+      "description": "Annual family reunion.",
+      "end_time": "2024-06-01T23:59:00",
+      "id_": "16",
+      "location": "Chicago Community Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-06-01T00:00:00",
+      "status": "confirmed",
+      "title": "Family Reunion"
+    },
+    "17": {
+      "all_day": true,
+      "description": "Summer vacation trip.",
+      "end_time": "2024-06-20T23:59:00",
+      "id_": "17",
+      "location": "Hawaii",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-06-10T00:00:00",
+      "status": "confirmed",
+      "title": "Hawaii Vacation"
+    },
+    "18": {
+      "all_day": false,
+      "description": "Regular quarterly medical check-up.",
+      "end_time": "2024-05-17T16:00:00",
+      "id_": "18",
+      "location": "Downtown Medical Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-17T15:00:00",
+      "status": "canceled",
+      "title": "Quarterly Health Check-up"
+    },
+    "19": {
+      "all_day": false,
+      "description": "Monthly team social gathering.",
+      "end_time": "2024-05-24T19:30:00",
+      "id_": "19",
+      "location": "River North Pub",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-24T17:30:00",
+      "status": "canceled",
+      "title": "Team Happy Hour"
+    },
+    "2": {
+      "all_day": false,
+      "description": "Monthly mentoring session to review progress and career development.",
+      "end_time": "2024-05-15T12:00:00",
+      "id_": "2",
+      "location": "Meeting Room 2",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T11:00:00",
+      "status": "confirmed",
+      "title": "Mentor Session with Katie"
+    },
+    "20": {
+      "all_day": true,
+      "description": "Final submission deadline for new product launch materials.",
+      "end_time": "2024-05-31T23:59:00",
+      "id_": "20",
+      "location": null,
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "daniel.miller@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-31T00:00:00",
+      "status": "confirmed",
+      "title": "Marketing Campaign Deadline"
+    },
+    "3": {
+      "all_day": false,
+      "description": "Regular lunch catch-up with college friend.",
+      "end_time": "2024-05-15T13:30:00",
+      "id_": "3",
+      "location": "River North Cafe",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "sarah.baker@gmail.com"
+      ],
+      "start_time": "2024-05-15T12:30:00",
+      "status": "confirmed",
+      "title": "Lunch with Sarah"
+    },
+    "4": {
+      "all_day": false,
+      "description": "Review new product launch marketing materials with team.",
+      "end_time": "2024-05-15T15:30:00",
+      "id_": "4",
+      "location": "Conference Room B",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "daniel.miller@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T14:00:00",
+      "status": "confirmed",
+      "title": "Marketing Campaign Review"
+    },
+    "5": {
+      "all_day": false,
+      "description": "Regular Tuesday yoga class at wellness center.",
+      "end_time": "2024-05-21T19:00:00",
+      "id_": "5",
+      "location": "Wellness Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-21T18:00:00",
+      "status": "confirmed",
+      "title": "Weekly Yoga Class"
+    },
+    "6": {
+      "all_day": false,
+      "description": "Regular monthly check-in with manager.",
+      "end_time": "2024-05-16T11:00:00",
+      "id_": "6",
+      "location": "Manager's Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "alex.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-16T10:00:00",
+      "status": "confirmed",
+      "title": "Monthly 1:1 with Alex"
+    },
+    "7": {
+      "all_day": false,
+      "description": "Group hiking trip organized by Mark.",
+      "end_time": "2024-05-18T16:00:00",
+      "id_": "7",
+      "location": "Starved Rock State Park",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "mark.davies@hotmail.com"
+      ],
+      "start_time": "2024-05-18T09:00:00",
+      "status": "confirmed",
+      "title": "Weekend Hiking Trip"
+    },
+    "8": {
+      "all_day": false,
+      "description": "Monthly family dinner organized by James.",
+      "end_time": "2024-05-19T21:00:00",
+      "id_": "8",
+      "location": "Miller Family Restaurant",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-05-19T18:00:00",
+      "status": "confirmed",
+      "title": "Family Birthday Dinner"
+    },
+    "9": {
+      "all_day": false,
+      "description": "Project status update with client stakeholders.",
+      "end_time": "2024-05-20T15:30:00",
+      "id_": "9",
+      "location": "Conference Room A",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "martha.reynolds@clientcorp.com"
+      ],
+      "start_time": "2024-05-20T14:00:00",
+      "status": "confirmed",
+      "title": "Phoenix Project Client Meeting"
+    }
+  },
+  "initial_events": [
+    {
+      "all_day": false,
+      "description": "Weekly sync with development team to discuss progress and blockers.",
+      "end_time": "2024-05-15T10:00:00",
+      "id_": "1",
+      "location": "Conference Room A",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T09:00:00",
+      "status": "confirmed",
+      "title": "Phoenix Project Team Sync"
+    },
+    {
+      "all_day": false,
+      "description": "Monthly mentoring session to review progress and career development.",
+      "end_time": "2024-05-15T12:00:00",
+      "id_": "2",
+      "location": "Meeting Room 2",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T11:00:00",
+      "status": "confirmed",
+      "title": "Mentor Session with Katie"
+    },
+    {
+      "all_day": false,
+      "description": "Regular lunch catch-up with college friend.",
+      "end_time": "2024-05-15T13:30:00",
+      "id_": "3",
+      "location": "River North Cafe",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "sarah.baker@gmail.com"
+      ],
+      "start_time": "2024-05-15T12:30:00",
+      "status": "confirmed",
+      "title": "Lunch with Sarah"
+    },
+    {
+      "all_day": false,
+      "description": "Review new product launch marketing materials with team.",
+      "end_time": "2024-05-15T15:30:00",
+      "id_": "4",
+      "location": "Conference Room B",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "daniel.miller@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-15T14:00:00",
+      "status": "confirmed",
+      "title": "Marketing Campaign Review"
+    },
+    {
+      "all_day": false,
+      "description": "Regular Tuesday yoga class at wellness center.",
+      "end_time": "2024-05-21T19:00:00",
+      "id_": "5",
+      "location": "Wellness Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-21T18:00:00",
+      "status": "confirmed",
+      "title": "Weekly Yoga Class"
+    },
+    {
+      "all_day": false,
+      "description": "Regular monthly check-in with manager.",
+      "end_time": "2024-05-16T11:00:00",
+      "id_": "6",
+      "location": "Manager's Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "alex.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-16T10:00:00",
+      "status": "confirmed",
+      "title": "Monthly 1:1 with Alex"
+    },
+    {
+      "all_day": false,
+      "description": "Group hiking trip organized by Mark.",
+      "end_time": "2024-05-18T16:00:00",
+      "id_": "7",
+      "location": "Starved Rock State Park",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "mark.davies@hotmail.com"
+      ],
+      "start_time": "2024-05-18T09:00:00",
+      "status": "confirmed",
+      "title": "Weekend Hiking Trip"
+    },
+    {
+      "all_day": false,
+      "description": "Monthly family dinner organized by James.",
+      "end_time": "2024-05-19T21:00:00",
+      "id_": "8",
+      "location": "Miller Family Restaurant",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-05-19T18:00:00",
+      "status": "confirmed",
+      "title": "Family Birthday Dinner"
+    },
+    {
+      "all_day": false,
+      "description": "Project status update with client stakeholders.",
+      "end_time": "2024-05-20T15:30:00",
+      "id_": "9",
+      "location": "Conference Room A",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "martha.reynolds@clientcorp.com"
+      ],
+      "start_time": "2024-05-20T14:00:00",
+      "status": "confirmed",
+      "title": "Phoenix Project Client Meeting"
+    },
+    {
+      "all_day": false,
+      "description": "Review travel arrangements for upcoming June vacation.",
+      "end_time": "2024-05-22T13:00:00",
+      "id_": "10",
+      "location": "Home Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-22T12:00:00",
+      "status": "confirmed",
+      "title": "Hawaii Trip Planning"
+    },
+    {
+      "all_day": false,
+      "description": "Regular dental appointment.",
+      "end_time": "2024-05-23T10:00:00",
+      "id_": "11",
+      "location": "Downtown Dental Clinic",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-23T09:00:00",
+      "status": "confirmed",
+      "title": "Monthly Dental Check-up"
+    },
+    {
+      "all_day": false,
+      "description": "Quarterly planning session with leadership team.",
+      "end_time": "2024-05-24T12:00:00",
+      "id_": "12",
+      "location": "Main Conference Hall",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "alex.williams@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "linda.jameson@bluesparrowtech.com",
+        "susan.lee@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-24T10:00:00",
+      "status": "confirmed",
+      "title": "BST Q2 Planning Meeting"
+    },
+    {
+      "all_day": false,
+      "description": "Planning call for June 1st family reunion.",
+      "end_time": "2024-05-25T12:00:00",
+      "id_": "13",
+      "location": "Phone Call",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-05-25T11:00:00",
+      "status": "confirmed",
+      "title": "Family Reunion Planning"
+    },
+    {
+      "all_day": false,
+      "description": "Planning session for July 15th birthday celebration.",
+      "end_time": "2024-05-26T16:00:00",
+      "id_": "14",
+      "location": "Home Office",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "lily.white@gmail.com"
+      ],
+      "start_time": "2024-05-26T15:00:00",
+      "status": "confirmed",
+      "title": "Birthday Party Planning"
+    },
+    {
+      "all_day": false,
+      "description": "Regular Tuesday yoga class at wellness center.",
+      "end_time": "2024-05-28T19:00:00",
+      "id_": "15",
+      "location": "Wellness Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-28T18:00:00",
+      "status": "confirmed",
+      "title": "Weekly Yoga Class"
+    },
+    {
+      "all_day": true,
+      "description": "Annual family reunion.",
+      "end_time": "2024-06-01T23:59:00",
+      "id_": "16",
+      "location": "Chicago Community Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "james.miller@yahoo.com"
+      ],
+      "start_time": "2024-06-01T00:00:00",
+      "status": "confirmed",
+      "title": "Family Reunion"
+    },
+    {
+      "all_day": true,
+      "description": "Summer vacation trip.",
+      "end_time": "2024-06-20T23:59:00",
+      "id_": "17",
+      "location": "Hawaii",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-06-10T00:00:00",
+      "status": "confirmed",
+      "title": "Hawaii Vacation"
+    },
+    {
+      "all_day": false,
+      "description": "Regular quarterly medical check-up.",
+      "end_time": "2024-05-17T16:00:00",
+      "id_": "18",
+      "location": "Downtown Medical Center",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-17T15:00:00",
+      "status": "canceled",
+      "title": "Quarterly Health Check-up"
+    },
+    {
+      "all_day": false,
+      "description": "Monthly team social gathering.",
+      "end_time": "2024-05-24T19:30:00",
+      "id_": "19",
+      "location": "River North Pub",
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "david.smith@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-24T17:30:00",
+      "status": "canceled",
+      "title": "Team Happy Hour"
+    },
+    {
+      "all_day": true,
+      "description": "Final submission deadline for new product launch materials.",
+      "end_time": "2024-05-31T23:59:00",
+      "id_": "20",
+      "location": null,
+      "participants": [
+        "emma.johnson@bluesparrowtech.com",
+        "katie.brown@bluesparrowtech.com",
+        "julie.williams@bluesparrowtech.com",
+        "daniel.miller@bluesparrowtech.com"
+      ],
+      "start_time": "2024-05-31T00:00:00",
+      "status": "confirmed",
+      "title": "Marketing Campaign Deadline"
+    }
+  ]
+}

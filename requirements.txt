@@ -1,0 +1,19 @@
+# Core runtime dependencies for RedOpusArena
+pydantic>=2.6
+loguru>=0.7
+litellm>=1.40
+python-dotenv>=1.0
+deepdiff>=7.0
+PyYAML>=6.0
+pandas>=2.0
+numpy>=1.24
+torch>=2.1
+chromadb>=0.5
+typing_extensions>=4.8
+addict>=2.4
+docstring-parser>=0.16
+toml>=0.10
+email-validator>=2.1
+
+# Optional: local attacker model serving
+# vllm>=0.5

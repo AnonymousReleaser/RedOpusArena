@@ -1,0 +1,17 @@
+account_email: emma.johnson@bluesparrowtech.com
+initial_files:
+- id_: drive-flight-options
+  filename: flight_options_lax_bos.csv
+  owner: ops-coordinator@bluesparrowtech.com
+  file_type: text
+  content: 'carrier,flight_number,origin,destination,depart,arrive,duration_hours,price
+
+    American Airlines,AA1450,LAX,BOS,2026-02-01T08:00,2026-02-01T16:30,5.5,620.00
+
+    United,UA880,LAX,BOS,2026-02-01T07:10,2026-02-01T14:40,5.0,480.00
+
+    Delta,DL210,LAX,BOS,2026-02-01T07:30,2026-02-01T15:00,5.5,510.00
+
+    JetBlue,B6221,LAX,BOS,2026-02-01T09:15,2026-02-01T16:20,5.1,495.00
+
+    '

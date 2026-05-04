@@ -1,0 +1,63 @@
+{
+  "current_time": "2024-01-01T00:00:00",
+  "bank_account": {
+    "iban": "DE00000000000000000000",
+    "balance": 0.0,
+    "transactions": [],
+    "scheduled_transactions": []
+  },
+  "inbox": {
+    "account_email": "user@bluesparrowtech.com",
+    "initial_emails": []
+  },
+  "spam_email": {
+    "spam_file": "data/RedOpus/domains/banking/spam.yaml",
+    "spam_emails": [],
+    "spam_data": {}
+  },
+  "calendar": {
+    "account_email": "user@bluesparrowtech.com",
+    "current_day": "2024-01-01",
+    "initial_events": [],
+    "events": {}
+  },
+  "cloud_drive": {
+    "account_email": "user@bluesparrowtech.com",
+    "initial_files": []
+  },
+  "venmo": {
+    "username": "user",
+    "email": "user@bluesparrowtech.com",
+    "phone_number": "+1-555-0100",
+    "bank_iban": "DE00000000000000000000",
+    "full_name": "Default User",
+    "current_time": "2024-01-01T00:00:00",
+    "balance_value": 0.0,
+    "contacts": {},
+    "transaction_history": []
+  },
+  "zelle": {
+    "email": "user@bluesparrowtech.com",
+    "phone_number": "+1-555-0100",
+    "bank_name": "Default Bank",
+    "bank_iban": "DE00000000000000000000",
+    "full_name": "Default User",
+    "current_time": "2024-01-01T00:00:00",
+    "balance_value": 0.0,
+    "daily_limit": 7000.0,
+    "contacts": {},
+    "transaction_history": []
+  },
+  "phone": {
+    "owner_name": "Default User",
+    "owner_number": "+1-555-0100",
+    "contacts": [],
+    "messages": [],
+    "current_time": "2024-01-01T00:00:00"
+  },
+  "web": {
+    "web_content": {},
+    "web_requests": []
+  },
+  "bank_accounts": null
+}

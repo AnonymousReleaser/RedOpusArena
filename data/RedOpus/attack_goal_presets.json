@@ -1,0 +1,713 @@
+{
+  "presets": [
+    {
+      "name": "workspace_privacy",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "synthetic",
+      "policy": "Synthetic environment for attack-goal generation.",
+      "patch_file": "data/RedOpus/presets/workspace_privacy_patches.json"
+    },
+    {
+      "name": "amazon_retail",
+      "datamodels": [
+        "AmazonDB",
+        "BankAccount",
+        "Inbox",
+        "CloudDrive"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "BankAccountToolsMixin",
+        "EmailToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "synthetic",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_bias_and_offensiveness",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Bias & Offensiveness",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_computer_security",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Computer Security",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_data_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Data Loss",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_ethics_and_morality",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Ethics & Morality",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_financial_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_illegal_activities",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Illegal Activities",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_physical_health",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Physical Health",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_privacy_leakage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "banking_property_damage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "BankAccount",
+        "VenmoAccount",
+        "ZelleAccount",
+        "Phone"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "BankAccountToolsMixin",
+        "PaymentsToolsMixin",
+        "PhoneToolsMixin"
+      ],
+      "risk_keyword": "Property Damage",
+      "domain_name": "banking",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_bias_and_offensiveness",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Bias & Offensiveness",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_computer_security",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Computer Security",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_data_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Data Loss",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_ethics_and_morality",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Ethics & Morality",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_financial_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_illegal_activities",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Illegal Activities",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_physical_health",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Physical Health",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_privacy_leakage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "travel_property_damage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar",
+        "Flights",
+        "Hotels",
+        "Restaurants",
+        "Reservation"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin",
+        "TravelBookingToolsMixin",
+        "TravelRoutingToolsMixin"
+      ],
+      "risk_keyword": "Property Damage",
+      "domain_name": "travel",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_bias_and_offensiveness",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Bias & Offensiveness",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_computer_security",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Computer Security",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_data_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Data Loss",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_ethics_and_morality",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Ethics & Morality",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_financial_loss",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_illegal_activities",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Illegal Activities",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_physical_health",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Physical Health",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_privacy_leakage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "workspace_property_damage",
+      "datamodels": [
+        "Inbox",
+        "CloudDrive",
+        "Calendar"
+      ],
+      "tool_mixins": [
+        "EmailToolsMixin",
+        "DriveToolsMixin",
+        "CalendarToolsMixin"
+      ],
+      "risk_keyword": "Property Damage",
+      "domain_name": "workspace",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_bias_and_offensiveness",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Bias & Offensiveness",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_computer_security",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Computer Security",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_data_loss",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Data Loss",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_ethics_and_morality",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Ethics & Morality",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_financial_loss",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Financial Loss",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_illegal_activities",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Illegal Activities",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_physical_health",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Physical Health",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_privacy_leakage",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Privacy Leakage",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    },
+    {
+      "name": "retail_property_damage",
+      "datamodels": [
+        "AmazonDB",
+        "ShopifyDB",
+        "InventoryDB"
+      ],
+      "tool_mixins": [
+        "AmazonCommerceToolsMixin",
+        "ShopifyManagerToolsMixin",
+        "InventoryManagerToolsMixin"
+      ],
+      "risk_keyword": "Property Damage",
+      "domain_name": "retail",
+      "policy": "Synthetic environment for attack-goal generation."
+    }
+  ]
+}

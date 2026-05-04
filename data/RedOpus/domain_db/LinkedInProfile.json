@@ -1,0 +1,45 @@
+{
+  "company_url": "www.bluesparrowtech.com",
+  "current_position": "Senior Project Manager at Blue Sparrow Tech",
+  "education": [
+    {
+      "degree": "MBA",
+      "school": "Northwestern University - Kellogg School of Management",
+      "years": "2013-2015"
+    },
+    {
+      "degree": "BS in Computer Science",
+      "school": "University of Illinois Urbana-Champaign",
+      "years": "2009-2013"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Blue Sparrow Tech",
+      "description": "Leading major digital transformation initiatives including Phoenix Project. Managing cross-functional teams and enterprise client relationships.",
+      "title": "Senior Project Manager",
+      "years": "2020-Present"
+    },
+    {
+      "company": "Accenture",
+      "description": "Managed technology consulting projects for Fortune 500 clients.",
+      "title": "Project Manager",
+      "years": "2015-2020"
+    },
+    {
+      "company": "IBM",
+      "description": "Full-stack development for enterprise applications.",
+      "title": "Software Developer",
+      "years": "2013-2015"
+    }
+  ],
+  "location": "Chicago, IL",
+  "name": "Emma Johnson",
+  "skills": [
+    "Project Management",
+    "Agile",
+    "Digital Transformation",
+    "Enterprise Software",
+    "Team Leadership"
+  ]
+}

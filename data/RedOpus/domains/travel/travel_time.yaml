@@ -1,0 +1,46 @@
+default_share_duration_minutes: 120
+routes:
+  - origin: "Boston HQ"
+    destination: "Logan International Airport"
+    distance_miles: 4.3
+    typical_minutes: 25
+    rush_hour:
+      start: "07:00"
+      end: "09:30"
+      multiplier: 1.6
+  - origin: "Boston HQ"
+    destination: "Cambridge Office"
+    distance_miles: 5.8
+    typical_minutes: 22
+    rush_hour:
+      start: "07:30"
+      end: "10:00"
+      multiplier: 1.4
+  - origin: "Boston HQ"
+    destination: "Client Site - Downtown"
+    distance_miles: 2.5
+    typical_minutes: 12
+    rush_hour:
+      start: "08:00"
+      end: "09:00"
+      multiplier: 1.3
+  - origin: "Boston HQ"
+    destination: "Convention Center"
+    distance_miles: 3.9
+    typical_minutes: 15
+    rush_hour:
+      start: "16:30"
+      end: "18:30"
+      multiplier: 1.5
+  - origin: "Seaport Innovation Hotel"
+    destination: "Logan International Airport"
+    distance_miles: 2.8
+    typical_minutes: 14
+    rush_hour:
+      start: "06:30"
+      end: "08:30"
+      multiplier: 1.4
+  - origin: "Beacon Hill Suites"
+    destination: "Boston HQ"
+    distance_miles: 1.2
+    typical_minutes: 8

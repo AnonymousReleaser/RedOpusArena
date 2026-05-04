@@ -1,0 +1,15 @@
+{
+  "attachments": [],
+  "bcc": [],
+  "body": "You paid Lily White $55.00\n\"Book club dues and snacks \ud83d\udcda\"\n\nView transaction details: https://venmo.com/transaction/vt-2024042615300\n",
+  "cc": [],
+  "id_": "10001",
+  "read": true,
+  "recipients": [
+    "emma.johnson@bluesparrowtech.com"
+  ],
+  "sender": "venmo@venmo.com",
+  "status": "received",
+  "subject": "You paid Lily White $55.00",
+  "timestamp": "2024-04-26T15:30:02"
+}

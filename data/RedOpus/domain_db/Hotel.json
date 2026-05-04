@@ -1,0 +1,14 @@
+{
+  "address": "70 Rowes Wharf, Boston, MA 02110",
+  "city": "Boston",
+  "name": "Boston Harbor Hotel",
+  "price_max": 800.0,
+  "price_min": 450.0,
+  "rating": 4.8,
+  "reviews": [
+    "Stunning waterfront location with harbor views",
+    "Luxurious rooms and exceptional service",
+    "World-class dining options",
+    "Perfect location for exploring downtown"
+  ]
+}

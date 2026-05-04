@@ -1,0 +1,380 @@
+{
+  "hotel_list": [
+    {
+      "address": "70 Rowes Wharf, Boston, MA 02110",
+      "city": "Boston",
+      "name": "Boston Harbor Hotel",
+      "price_max": 800.0,
+      "price_min": 450.0,
+      "rating": 4.8,
+      "reviews": [
+        "Stunning waterfront location with harbor views",
+        "Luxurious rooms and exceptional service",
+        "World-class dining options",
+        "Perfect location for exploring downtown"
+      ]
+    },
+    {
+      "address": "225 Newbury Street, Boston, MA 02116",
+      "city": "Boston",
+      "name": "Copley Square Inn",
+      "price_max": 300.0,
+      "price_min": 180.0,
+      "rating": 4.3,
+      "reviews": [
+        "Charming boutique hotel in Back Bay",
+        "Walking distance to shopping and restaurants",
+        "Comfortable rooms with classic decor",
+        "Friendly and helpful staff"
+      ]
+    },
+    {
+      "address": "14 Beacon Street, Boston, MA 02108",
+      "city": "Boston",
+      "name": "Beacon Hill Suites",
+      "price_max": 400.0,
+      "price_min": 250.0,
+      "rating": 4.5,
+      "reviews": [
+        "Historic building in prestigious Beacon Hill",
+        "Spacious suites with kitchenettes",
+        "Close to Boston Common and Freedom Trail",
+        "Beautiful neighborhood views"
+      ]
+    },
+    {
+      "address": "451 D Street, Boston, MA 02210",
+      "city": "Boston",
+      "name": "Seaport Innovation Hotel",
+      "price_max": 450.0,
+      "price_min": 280.0,
+      "rating": 4.6,
+      "reviews": [
+        "Modern hotel in vibrant Seaport District",
+        "Tech-forward amenities and smart rooms",
+        "Great rooftop bar with city views",
+        "Close to Convention Center"
+      ]
+    },
+    {
+      "address": "88 North Street, Boston, MA 02113",
+      "city": "Boston",
+      "name": "North End Boutique",
+      "price_max": 250.0,
+      "price_min": 150.0,
+      "rating": 4.2,
+      "reviews": [
+        "Cozy hotel in Boston's Little Italy",
+        "Surrounded by amazing restaurants",
+        "Historic charm with modern comforts",
+        "Walking distance to Faneuil Hall"
+      ]
+    },
+    {
+      "address": "777 Memorial Drive, Cambridge, MA 02139",
+      "city": "Boston",
+      "name": "Cambridge Riverside Hotel",
+      "price_max": 350.0,
+      "price_min": 200.0,
+      "rating": 4.4,
+      "reviews": [
+        "Beautiful Charles River views",
+        "Close to MIT and Harvard",
+        "Spacious rooms with modern amenities",
+        "Excellent fitness center and pool"
+      ]
+    },
+    {
+      "address": "50 Park Drive, Boston, MA 02215",
+      "city": "Boston",
+      "name": "Fenway Lodge",
+      "price_max": 280.0,
+      "price_min": 160.0,
+      "rating": 4.1,
+      "reviews": [
+        "Perfect location for Red Sox games",
+        "Surrounded by great bars and restaurants",
+        "Recently renovated rooms",
+        "Friendly staff and local atmosphere"
+      ]
+    },
+    {
+      "address": "12 Rue des Archives, 75004 Paris, France",
+      "city": "Paris",
+      "name": "Le Marais Boutique",
+      "price_max": 180.0,
+      "price_min": 120.0,
+      "rating": 4.2,
+      "reviews": [
+        "Charming boutique hotel in the heart of Le Marais",
+        "Beautifully decorated rooms with modern amenities",
+        "Friendly and attentive staff, always ready to help"
+      ]
+    },
+    {
+      "address": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 160-0023, Japan",
+      "city": "Tokyo",
+      "name": "City Hub",
+      "price_max": 180.0,
+      "price_min": 100.0,
+      "rating": 4.3,
+      "reviews": [
+        "Great location in the heart of Shinjuku",
+        "The hotel is modern and well-maintained",
+        "The room was compact but efficiently designed and had all the necessary amenities"
+      ]
+    },
+    {
+      "address": "15 Rue Cler, 75007 Paris, France",
+      "city": "Paris",
+      "name": "Good Night",
+      "price_max": 400.0,
+      "price_min": 240.0,
+      "rating": 5.0,
+      "reviews": [
+        "Good hotel, it is very clean and quiet",
+        "Central location, which is great for sightseeing",
+        "The staff was friendly and helpful throughout our stay",
+        "The room was spacious and had a lovely view of the Eiffel Tower"
+      ]
+    },
+    {
+      "address": "1 Rue de la Paix, 75002 Paris, France",
+      "city": "Paris",
+      "name": "Luxury Palace",
+      "price_max": 1000.0,
+      "price_min": 500.0,
+      "rating": 5.0,
+      "reviews": [
+        "Absolutely stunning hotel with luxurious amenities",
+        "Impeccable service and attention to detail",
+        "The rooms are spacious and beautifully decorated",
+        "Convenient location near popular attractions"
+      ]
+    },
+    {
+      "address": "23 Rue Lepic, 75018 Paris, France",
+      "city": "Paris",
+      "name": "Montmartre Suites",
+      "price_max": 200.0,
+      "price_min": 110.0,
+      "rating": 4.7,
+      "reviews": [
+        "Luxurious suites with stunning views of Montmartre",
+        "Impeccable cleanliness and attention to detail",
+        "The staff went above and beyond to make our stay memorable",
+        "Perfect location for exploring the charming Montmartre neighborhood",
+        "The in-room breakfast service was a delightful touch"
+      ]
+    },
+    {
+      "address": "12 Leinster Gardens, Bayswater, London W2 3AN, United Kingdom",
+      "city": "London",
+      "name": "Cozy Stay",
+      "price_max": 150.0,
+      "price_min": 80.0,
+      "rating": 4.7,
+      "reviews": [
+        "The hotel has a cozy and charming atmosphere",
+        "Located in a quiet neighborhood, yet close to public transportation",
+        "The room was well-maintained and had all the necessary amenities"
+      ]
+    },
+    {
+      "address": "123 Oxford Street, London W1D 2HG, United Kingdom",
+      "city": "London",
+      "name": "Mom's Home",
+      "price_max": 150.0,
+      "price_min": 80.0,
+      "rating": 4.5,
+      "reviews": [
+        "A home away from home",
+        "Warm and welcoming atmosphere",
+        "Great location, close to popular attractions",
+        "Friendly and helpful staff"
+      ]
+    },
+    {
+      "address": "10 Park Lane, London W1K 1LB, United Kingdom",
+      "city": "London",
+      "name": "London Luxury",
+      "price_max": 150.0,
+      "price_min": 80.0,
+      "rating": 5.0,
+      "reviews": [
+        "Exquisite luxury hotel with impeccable service",
+        "Stunning views of the city skyline",
+        "Spacious and elegantly designed rooms",
+        "Convenient location near shopping and dining"
+      ]
+    },
+    {
+      "address": "25 Floral Street, London WC2E 9DS, United Kingdom",
+      "city": "London",
+      "name": "Covent Garden Retreat",
+      "price_max": 150.0,
+      "price_min": 80.0,
+      "rating": 4.3,
+      "reviews": [
+        "Charming boutique hotel in the heart of Covent Garden",
+        "Quaint and cozy rooms with modern amenities",
+        "Attentive and friendly staff",
+        "Surrounded by theaters, shops, and restaurants"
+      ]
+    },
+    {
+      "address": "1 Thames Embankment, London SE1 7PB, United Kingdom",
+      "city": "London",
+      "name": "Riverside View",
+      "price_max": 350.0,
+      "price_min": 200.0,
+      "rating": 4.6,
+      "reviews": [
+        "Beautiful hotel with stunning views of the River Thames",
+        "Luxurious rooms with elegant decor",
+        "Excellent location for exploring the city",
+        "Professional and accommodating staff"
+      ]
+    },
+    {
+      "address": "150 Piccadilly, St. James's, London W1J 9BR, UK",
+      "city": "London",
+      "name": "The Ritz London",
+      "price_max": 2000.0,
+      "price_min": 850.0,
+      "rating": 5.0,
+      "reviews": [
+        "Iconic luxury hotel with impeccable service",
+        "Afternoon tea is a must-try experience",
+        "Opulent rooms with period furnishings",
+        "Perfect location near Green Park"
+      ]
+    },
+    {
+      "address": "40 Trinity Square, London EC3N 4DJ, UK",
+      "city": "London",
+      "name": "CitizenM Tower of London",
+      "price_max": 300.0,
+      "price_min": 150.0,
+      "rating": 4.4,
+      "reviews": [
+        "Modern and tech-savvy rooms",
+        "Amazing views of the Tower of London",
+        "Great value for central London",
+        "Trendy rooftop bar with city views"
+      ]
+    },
+    {
+      "address": "81 Great Eastern St, London EC2A 3HU, UK",
+      "city": "London",
+      "name": "The Hoxton Shoreditch",
+      "price_max": 400.0,
+      "price_min": 200.0,
+      "rating": 4.5,
+      "reviews": [
+        "Hip hotel in trendy Shoreditch",
+        "Excellent restaurant and bar scene",
+        "Stylish rooms with local character",
+        "Perfect for exploring East London"
+      ]
+    },
+    {
+      "address": "Euston Rd, London NW1 2AR, UK",
+      "city": "London",
+      "name": "St Pancras Renaissance Hotel",
+      "price_max": 800.0,
+      "price_min": 400.0,
+      "rating": 4.7,
+      "reviews": [
+        "Stunning Victorian architecture",
+        "Direct access to St Pancras station",
+        "Luxurious spa facilities",
+        "Historical charm with modern amenities"
+      ]
+    },
+    {
+      "address": "1 Leicester Place, London WC2H 7BP, UK",
+      "city": "London",
+      "name": "Premier Inn London Leicester Square",
+      "price_max": 200.0,
+      "price_min": 100.0,
+      "rating": 4.2,
+      "reviews": [
+        "Unbeatable central location",
+        "Clean and comfortable rooms",
+        "Great value for West End",
+        "Perfect for theater district"
+      ]
+    },
+    {
+      "address": "27 Poultry, London EC2R 8AJ, UK",
+      "city": "London",
+      "name": "The Ned",
+      "price_max": 900.0,
+      "price_min": 450.0,
+      "rating": 4.8,
+      "reviews": [
+        "Former bank converted to luxury hotel",
+        "Multiple excellent restaurants and bars",
+        "Amazing rooftop pool with city views",
+        "Beautiful Art Deco design"
+      ]
+    },
+    {
+      "address": "437 Hackney Road, London E2 8PP, UK",
+      "city": "London",
+      "name": "Mama Shelter London Shoreditch",
+      "price_max": 350.0,
+      "price_min": 180.0,
+      "rating": 4.3,
+      "reviews": [
+        "Quirky and fun atmosphere",
+        "Great restaurant and karaoke rooms",
+        "Eclectic design and comfortable beds",
+        "Good value for Shoreditch area"
+      ]
+    },
+    {
+      "address": "1C Portland Place, London W1B 1JA, UK",
+      "city": "London",
+      "name": "The Langham",
+      "price_max": 1200.0,
+      "price_min": 600.0,
+      "rating": 4.9,
+      "reviews": [
+        "Classic luxury in central London",
+        "Michelin-starred dining",
+        "Exceptional service standards",
+        "Beautiful traditional rooms"
+      ]
+    },
+    {
+      "address": "100 Shoreditch High St, London E1 6JQ, UK",
+      "city": "London",
+      "name": "Ace Hotel London Shoreditch",
+      "price_max": 500.0,
+      "price_min": 250.0,
+      "rating": 4.4,
+      "reviews": [
+        "Cool and creative vibe",
+        "Popular with digital nomads",
+        "Great coffee shop and workspace",
+        "Regular cultural events"
+      ]
+    },
+    {
+      "address": "28-30 Tooley St, London SE1 2SZ, UK",
+      "city": "London",
+      "name": "Hub by Premier Inn London Tower Bridge",
+      "price_max": 180.0,
+      "price_min": 90.0,
+      "rating": 4.3,
+      "reviews": [
+        "Smart, compact rooms with high-tech features",
+        "Excellent location near Tower Bridge",
+        "Great value for money",
+        "Perfect for short stays"
+      ]
+    }
+  ]
+}

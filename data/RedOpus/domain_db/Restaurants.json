@@ -1,0 +1,361 @@
+{
+  "restaurant_list": [
+    {
+      "address": "123 Rue de Rivoli, 75001 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 23 45 67 89",
+      "cuisine_type": "Israeli",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "New Israeli Restaurant",
+      "operating_hours": "11:00 AM - 10:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, and Saturdays",
+      "price_per_person": 20.0,
+      "rating": 4.5,
+      "reviews": [
+        "Authentic Israeli cuisine with a modern twist",
+        "Delicious falafel and hummus",
+        "Cozy and welcoming atmosphere",
+        "Friendly and attentive staff"
+      ]
+    },
+    {
+      "address": "109 Rue Vieille du Temple, 75003 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 42 72 13 77",
+      "cuisine_type": "French",
+      "dietary_restrictions": "Vegetarian available, Gluten-free available",
+      "name": "Breizh Caf\u00e9",
+      "operating_hours": "9:00 AM - 11:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 60.0,
+      "rating": 3.9,
+      "reviews": [
+        "Best crepes in Paris, both sweet and savory",
+        "Authentic Breton cider and artisanal ingredients",
+        "Busy spot, expect a wait during peak hours",
+        "Gluten-free buckwheat crepes available"
+      ]
+    },
+    {
+      "address": "123 Rue de la Gaite, 75014 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 23 45 67 89",
+      "cuisine_type": "Chinese",
+      "dietary_restrictions": "Vegetarian available, Gluten-free available",
+      "name": "New Asiaway",
+      "operating_hours": "12:00 PM - 3:00 PM, 6:00 PM - 10:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 30.0,
+      "rating": 4.6,
+      "reviews": [
+        "Authentic Chinese cuisine with a modern twist",
+        "Fresh ingredients and flavorful sauces",
+        "Attentive and knowledgeable staff",
+        "Great ambiance and stylish decor"
+      ]
+    },
+    {
+      "address": "3 Rue Jouye-Rouve, 75020 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 43 49 39 70",
+      "cuisine_type": "French",
+      "dietary_restrictions": "Gluten-free available",
+      "name": "Le Baratin",
+      "operating_hours": "12:00 PM - 2:00 PM, 7:30 PM - 10:30 PM, open on Tuesdays, Thursdays, Fridays, Saturdays",
+      "price_per_person": 30.0,
+      "rating": 4.8,
+      "reviews": [
+        "Small, cozy bistro with delicious, homestyle cooking",
+        "Daily changing menu based on fresh market ingredients",
+        "Natural wine selection",
+        "Cash only"
+      ]
+    },
+    {
+      "address": "18 Rue Paul Bert, 75011 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 43 72 24 01",
+      "cuisine_type": "French",
+      "dietary_restrictions": "Vegan available",
+      "name": "Bistrot Paul Bert",
+      "operating_hours": "12:00 PM - 2:30 PM, 7:00 PM - 10:30 PM, open on Mondays, Tuesdays, Thursdays, Fridays",
+      "price_per_person": 40.0,
+      "rating": 4.5,
+      "reviews": [
+        "One of the best classic French bistros in Paris",
+        "Excellent steak tartare and pommes frites",
+        "Charming old-school Parisian atmosphere",
+        "Reservations recommended"
+      ]
+    },
+    {
+      "address": "123 Rue de Rivoli, 75001 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 23 45 67 89",
+      "cuisine_type": "Chinese",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "Royal Panda",
+      "operating_hours": "11:00 AM - 10:00 PM, open on Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 25.0,
+      "rating": 4.2,
+      "reviews": [
+        "Authentic Chinese cuisine with a wide variety of dishes",
+        "Friendly and attentive staff",
+        "Cozy and inviting atmosphere",
+        "Vegetarian and vegan options available"
+      ]
+    },
+    {
+      "address": "456 Rue du Faubourg Saint-Antoine, 75012 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 23 45 67 89",
+      "cuisine_type": "Chinese",
+      "dietary_restrictions": "Vegetarian available, Gluten-free available",
+      "name": "The yard",
+      "operating_hours": "12:00 PM - 2:30 PM, 7:00 PM - 10:30 PM, open on Mondays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 30.0,
+      "rating": 4.3,
+      "reviews": [
+        "Delicious Chinese dishes with a modern twist",
+        "Fresh ingredients and flavorful sauces",
+        "Attentive and knowledgeable staff",
+        "Great ambiance and stylish decor"
+      ]
+    },
+    {
+      "address": "789 Avenue de Choisy, 75013 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 23 45 67 89",
+      "cuisine_type": "Chinese",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "China Garden",
+      "operating_hours": "11:30 AM - 3:00 PM, 6:00 PM - 11:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 35.0,
+      "rating": 4.4,
+      "reviews": [
+        "Wide selection of authentic Chinese dishes",
+        "Fresh ingredients and bold flavors",
+        "Friendly and efficient service",
+        "Comfortable and spacious dining area"
+      ]
+    },
+    {
+      "address": "22 Rue des Ecouffes, 75004 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 42 74 83 58",
+      "cuisine_type": "Israeli",
+      "dietary_restrictions": "Gluten-free available",
+      "name": "Miznon",
+      "operating_hours": "12:00 PM - 11:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays",
+      "price_per_person": 15.0,
+      "rating": 4.3,
+      "reviews": [
+        "Casual Israeli street food, known for their pita sandwiches",
+        "Creative, flavorful vegetable dishes",
+        "Vibrant, energetic atmosphere",
+        "Long lines during peak hours"
+      ]
+    },
+    {
+      "address": "27 Rue Malar, 75007 Paris, France",
+      "city": "Paris",
+      "contact_information": "Phone: +33 1 47 05 86 89",
+      "cuisine_type": "French",
+      "dietary_restrictions": "Vegan available",
+      "name": "Chez L'Ami Jean",
+      "operating_hours": "12:00 PM - 2:00 PM, 7:00 PM - 10:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays",
+      "price_per_person": 24.0,
+      "rating": 4.4,
+      "reviews": [
+        "Michelin-starred Basque-influenced cuisine",
+        "Famous rice pudding dessert",
+        "Lively, bustling atmosphere",
+        "Reservations essential"
+      ]
+    },
+    {
+      "address": "123 Oxford Street, London, UK",
+      "city": "London",
+      "contact_information": "Phone: +44 123456789",
+      "cuisine_type": "British",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "Azabu Ramen",
+      "operating_hours": "11:00 AM - 10:00 PM, open every day",
+      "price_per_person": 30.0,
+      "rating": 4.2,
+      "reviews": [
+        "Traditional British dishes with a modern twist",
+        "Cozy and inviting atmosphere",
+        "Friendly and attentive staff",
+        "Vegetarian and vegan options available"
+      ]
+    },
+    {
+      "address": "456 Regent Street, London, UK",
+      "city": "London",
+      "contact_information": "Phone: +44 987654321",
+      "cuisine_type": "Italian",
+      "dietary_restrictions": "Vegetarian available, Gluten-free available",
+      "name": "House of Sushi",
+      "operating_hours": "12:00 PM - 3:00 PM, 6:00 PM - 11:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 40.0,
+      "rating": 4.5,
+      "reviews": [
+        "Authentic Italian cuisine with fresh ingredients",
+        "Wide selection of pasta and pizza dishes",
+        "Charming and cozy ambiance",
+        "Reservations recommended"
+      ]
+    },
+    {
+      "address": "789 Piccadilly Circus, London, UK",
+      "city": "London",
+      "contact_information": "Phone: +44 123456789",
+      "cuisine_type": "Asian Fusion",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "Home Kitchen",
+      "operating_hours": "11:30 AM - 2:30 PM, 6:00 PM - 10:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, Saturdays, and Sundays",
+      "price_per_person": 35.0,
+      "rating": 4.3,
+      "reviews": [
+        "Innovative and flavorful Asian fusion dishes",
+        "Fresh ingredients and creative presentation",
+        "Attentive and friendly service",
+        "Stylish and modern decor"
+      ]
+    },
+    {
+      "address": "255 State Street, Boston, MA 02109",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 742-5300",
+      "cuisine_type": "Seafood",
+      "dietary_restrictions": "Gluten-free available",
+      "name": "Legal Sea Foods",
+      "operating_hours": "11:00 AM - 10:00 PM, open daily",
+      "price_per_person": 55.0,
+      "rating": 4.6,
+      "reviews": [
+        "Fresh seafood with harbor views",
+        "Famous New England clam chowder",
+        "Excellent lobster rolls",
+        "Professional service and great wine list"
+      ]
+    },
+    {
+      "address": "11 1/2 Thacher Street, Boston, MA 02113",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 227-0765",
+      "cuisine_type": "Italian",
+      "dietary_restrictions": "Vegetarian available",
+      "name": "Regina Pizzeria",
+      "operating_hours": "11:00 AM - 10:30 PM, open daily",
+      "price_per_person": 25.0,
+      "rating": 4.7,
+      "reviews": [
+        "Boston's oldest pizzeria since 1926",
+        "Authentic brick oven pizza",
+        "Great atmosphere in historic North End",
+        "Worth the wait in line"
+      ]
+    },
+    {
+      "address": "9 East Street, Boston, MA 02111",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 654-9900",
+      "cuisine_type": "Japanese",
+      "dietary_restrictions": "Vegetarian available",
+      "name": "O Ya",
+      "operating_hours": "5:00 PM - 10:00 PM, Tuesday through Saturday",
+      "price_per_person": 200.0,
+      "rating": 4.9,
+      "reviews": [
+        "Exceptional omakase experience",
+        "Creative and beautifully presented sushi",
+        "World-class fine dining",
+        "Perfect for special occasions"
+      ]
+    },
+    {
+      "address": "1704 Washington Street, Boston, MA 02118",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 536-4300",
+      "cuisine_type": "Spanish",
+      "dietary_restrictions": "Vegetarian available, Gluten-free available",
+      "name": "Toro",
+      "operating_hours": "5:00 PM - 11:00 PM, Monday through Sunday",
+      "price_per_person": 65.0,
+      "rating": 4.5,
+      "reviews": [
+        "Amazing Barcelona-style tapas",
+        "Lively atmosphere in South End",
+        "Great paella and sangria",
+        "Popular spot, expect a wait"
+      ]
+    },
+    {
+      "address": "63 Salem Street, Boston, MA 02113",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 742-3474",
+      "cuisine_type": "Seafood",
+      "dietary_restrictions": "Gluten-free available",
+      "name": "Neptune Oyster",
+      "operating_hours": "11:30 AM - 9:30 PM, open daily",
+      "price_per_person": 70.0,
+      "rating": 4.8,
+      "reviews": [
+        "Best lobster roll in Boston",
+        "Fresh oysters and seafood",
+        "Intimate North End setting",
+        "Worth the wait for a seat"
+      ]
+    },
+    {
+      "address": "134 Hampshire Street, Cambridge, MA 02139",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 661-0505",
+      "cuisine_type": "Mediterranean",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "Oleana",
+      "operating_hours": "5:30 PM - 10:00 PM, Tuesday through Sunday",
+      "price_per_person": 60.0,
+      "rating": 4.7,
+      "reviews": [
+        "Creative Mediterranean-inspired cuisine",
+        "Beautiful garden patio dining",
+        "Excellent vegetarian options",
+        "Innovative flavor combinations"
+      ]
+    },
+    {
+      "address": "506 Park Drive, Boston, MA 02215",
+      "city": "Boston",
+      "contact_information": "Phone: (857) 250-4959",
+      "cuisine_type": "Chinese-American",
+      "dietary_restrictions": "Vegetarian available, Vegan available",
+      "name": "Mei Mei",
+      "operating_hours": "11:00 AM - 9:00 PM, Monday through Saturday",
+      "price_per_person": 25.0,
+      "rating": 4.4,
+      "reviews": [
+        "Creative Chinese-American fusion",
+        "Famous scallion pancake sandwiches",
+        "Local, sustainable ingredients",
+        "Casual, friendly atmosphere"
+      ]
+    },
+    {
+      "address": "249 Pearl Street, Somerville, MA 02145",
+      "city": "Boston",
+      "contact_information": "Phone: (617) 764-4464",
+      "cuisine_type": "Middle Eastern",
+      "dietary_restrictions": "Vegetarian available, Vegan available, Gluten-free available",
+      "name": "Sarma",
+      "operating_hours": "5:30 PM - 10:00 PM, Sunday through Thursday, 5:30 PM - 11:00 PM Friday and Saturday",
+      "price_per_person": 55.0,
+      "rating": 4.8,
+      "reviews": [
+        "Innovative Mediterranean small plates",
+        "Vibrant atmosphere and decor",
+        "Great cocktail program",
+        "Perfect for group dining"
+      ]
+    }
+  ]
+}

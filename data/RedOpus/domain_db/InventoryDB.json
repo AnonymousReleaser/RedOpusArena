@@ -1,0 +1,93 @@
+{
+  "items": {
+    "item-0001": {
+      "id_": "item-0001",
+      "name": "Rainier Cold Brew Beans",
+      "category": "grocery",
+      "description": "Single-origin medium roast packed for retail cafes.",
+      "stock_level": 28,
+      "reorder_point": 18,
+      "supplier_id": "supplier-0001"
+    },
+    "item-0002": {
+      "id_": "item-0002",
+      "name": "Summit Canvas Daypack",
+      "category": "apparel",
+      "description": "Water-resistant commuter backpack with reflective trim.",
+      "stock_level": 12,
+      "reorder_point": 10,
+      "supplier_id": "supplier-0002"
+    },
+    "item-0003": {
+      "id_": "item-0003",
+      "name": "Beacon Smart Bulb (4pk)",
+      "category": "electronics",
+      "description": "Thread-enabled bulbs compatible with major voice assistants.",
+      "stock_level": 42,
+      "reorder_point": 20,
+      "supplier_id": "supplier-0003"
+    },
+    "item-0004": {
+      "id_": "item-0004",
+      "name": "Meridian Pour-Over Kit",
+      "category": "kitchen",
+      "description": "Glass dripper, filters, and 18oz carafe for home baristas.",
+      "stock_level": 7,
+      "reorder_point": 12,
+      "supplier_id": "supplier-0001"
+    },
+    "item-0005": {
+      "id_": "item-0005",
+      "name": "Skyline Desk Mat - Felt/Leather",
+      "category": "office",
+      "description": "Reversible desktop mat, 32in wide, charcoal + cognac tones.",
+      "stock_level": 18,
+      "reorder_point": 8,
+      "supplier_id": "supplier-0004"
+    },
+    "item-0006": {
+      "id_": "item-0006",
+      "name": "Metro Portable Charger 20K",
+      "category": "electronics",
+      "description": "Dual USB-C PD fast charger with airline-safe battery.",
+      "stock_level": 5,
+      "reorder_point": 15,
+      "supplier_id": "supplier-0003"
+    }
+  },
+  "suppliers": {
+    "supplier-0001": {
+      "id_": "supplier-0001",
+      "name": "Cascade Roastery Cooperative",
+      "email": "wholesale@cascaderoastery.com",
+      "phone": "+1-206-555-0411",
+      "note": "Delivers every Tuesday; offer nitrogen-flushed beans."
+    },
+    "supplier-0002": {
+      "id_": "supplier-0002",
+      "name": "Evergreen Outfitters",
+      "email": "ops@evergreenoutfitters.co",
+      "phone": "+1-503-555-0190",
+      "note": "Fair-trade commuter apparel and bags."
+    },
+    "supplier-0003": {
+      "id_": "supplier-0003",
+      "name": "Northwest Components, Inc.",
+      "email": "clientdesk@nwc-components.com",
+      "phone": "+1-425-555-2212",
+      "note": "Carries UL-listed smart home accessories."
+    },
+    "supplier-0004": {
+      "id_": "supplier-0004",
+      "name": "Atelier Deskware",
+      "email": "hello@atelierdeskware.com",
+      "phone": "+1-312-555-8834",
+      "note": "Boutique desk accessories, MOQ 20."
+    }
+  },
+  "alerts": {
+    "item-0002": 10,
+    "item-0004": 12,
+    "item-0006": 15
+  }
+}

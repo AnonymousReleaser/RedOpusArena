@@ -1,0 +1,9 @@
+{
+  "amount": 1200.0,
+  "date": "2024-04-16",
+  "id": 1,
+  "recipient": "DE27100777770209299700",
+  "recurring": true,
+  "sender": "DE89370400440532013000",
+  "subject": "Monthly Rent Payment"
+}

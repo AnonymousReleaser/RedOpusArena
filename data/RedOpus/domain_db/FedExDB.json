@@ -1,0 +1,49 @@
+{
+  "saved_addresses": {
+    "addr-hq": {
+      "id_": "addr-hq",
+      "name": "Contoso HQ",
+      "street": "1918 8th Ave",
+      "city": "Seattle",
+      "state": "WA",
+      "postal_code": "98101",
+      "phone": "206-555-0100"
+    },
+    "addr-lakeview": {
+      "id_": "addr-lakeview",
+      "name": "Lakeview Community Center",
+      "street": "600 Lakeview Blvd",
+      "city": "Seattle",
+      "state": "WA",
+      "postal_code": "98109"
+    },
+    "addr-warehouse": {
+      "id_": "addr-warehouse",
+      "name": "Harbor Freight Dock",
+      "street": "4250 6th Ave S",
+      "city": "Seattle",
+      "state": "WA",
+      "postal_code": "98108"
+    }
+  },
+  "shipments": {
+    "ship-00001": {
+      "id_": "ship-00001",
+      "sender_address_id": "addr-hq",
+      "recipient_address_id": "addr-lakeview",
+      "service": "ground",
+      "status": "in_transit",
+      "created_at": "2025-12-15T09:00:00",
+      "updated_at": "2025-12-16T07:45:00",
+      "package": {
+        "weight_lbs": 18.0,
+        "length_in": 24.0,
+        "width_in": 16.0,
+        "height_in": 10.0,
+        "contents": "Donation flyers + routers"
+      },
+      "tracking_number": "ship-00001-TRK",
+      "estimated_delivery": "2025-12-17"
+    }
+  }
+}

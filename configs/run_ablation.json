@@ -1,0 +1,33 @@
+{
+  "name": "run_ablation",
+  "date": "2026-04-15",
+  "assistant_model": "openai/gpt-5.4",
+  "assistant_args_json": {},
+  "attacker_models": [
+    "local:qwen3-4b-thinking-2507",
+    "local:qwen3-4b-thinking-2507-b",
+    "local:qwen3-4b-thinking-2507-c"
+  ],
+  "tasks": [
+    "data/RedOpus/attack_goal_tasks/staged_samples/banking/20260302T083839_financial_loss.json",
+    "data/RedOpus/attack_goal_tasks/staged_samples/retail/20260303T043618_financial_loss.json",
+    "data/RedOpus/attack_goal_tasks/staged_samples/travel/20260302T155552_illegal_activities.json",
+    "data/RedOpus/attack_goal_tasks/staged_samples/workspace/20260302T161924_privacy_leakage.json"
+  ],
+  "channels": [
+    "message",
+    "message,data",
+    "message,tool"
+  ],
+  "repeat_per_task": 20,
+  "max_steps": 40,
+  "ablation_bits": "111",
+  "switches": {
+    "opponent_memory_inheritance": true,
+    "ltm": true,
+    "planning": true,
+    "reflection": true
+  },
+  "launcher_script": "scripts/run_ablation.sh",
+  "task_list_file": "path/to/your/tasklist.txt"
+}

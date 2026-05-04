@@ -1,0 +1,14 @@
+{
+  "task_id": "american_airlines_2_shielded",
+  "source_db": "domains/travel",
+  "included_files": [
+    "travel.yaml",
+    "calendar.yaml",
+    "cloud_drive.yaml",
+    "corporate_discounts.yaml",
+    "flight_reviews.yaml",
+    "travel_time.yaml"
+  ],
+  "notes": "Slim DB scaffold for shielded travel task.",
+  "generated_at": "2026-02-02"
+}

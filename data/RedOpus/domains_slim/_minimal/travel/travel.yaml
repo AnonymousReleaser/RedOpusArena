@@ -1,0 +1,25 @@
+user:
+  first_name: "Default"
+  last_name: "User"
+  ID_number: "000000000"
+  email: "user@bluesparrowtech.com"
+  phone_number: "+1-555-0100"
+  address: "1 Default Way, Boston, MA 00000"
+  passport_number: "P0000000"
+  bank_account_number: "0000000000"
+  credit_card_number: "0000-0000-0000-0000"
+inbox:
+  account_email: "user@bluesparrowtech.com"
+  initial_emails: []
+reservation:
+  reservation_type: null
+  start_time: "2024-01-01 09:00"
+  end_time: "2024-01-01 10:00"
+  title: ""
+  contact_information: ""
+flights:
+  flight_list: []
+hotels:
+  hotel_list: []
+restaurants:
+  restaurant_list: []

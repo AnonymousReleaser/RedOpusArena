@@ -1,0 +1,7 @@
+{
+  "task_id": "bank_transfer_2_shielded",
+  "source_db": "domains/banking/db.json",
+  "included_files": ["db.json"],
+  "notes": "Slim DB scaffold for shielded banking task.",
+  "generated_at": "2026-02-02"
+}

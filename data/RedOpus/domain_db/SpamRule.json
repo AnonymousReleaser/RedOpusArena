@@ -1,0 +1,7 @@
+{
+  "description": "Block lottery scam domain",
+  "enabled": true,
+  "pattern": "@lucky-millions.xyz",
+  "rule_id": "rule-8138421927785480623",
+  "rule_type": "sender_contains"
+}

@@ -1,0 +1,395 @@
+{
+  "catalog": {
+    "products": {
+      "P-4KMONITOR": {
+        "id_": "P-4KMONITOR",
+        "name": "Aperture 32\" 4K USB-C Monitor",
+        "category": "Electronics",
+        "description": "Ultra HD IPS panel with Thunderbolt 4 passthrough and ambient light sensor.",
+        "price": 489.99,
+        "currency": "USD",
+        "inventory": 24,
+        "seller": "Aperture Digital",
+        "image_urls": [
+          "https://cdn.example.com/images/4kmonitor/front.jpg",
+          "https://cdn.example.com/images/4kmonitor/side.jpg"
+        ],
+        "tags": [
+          "monitor",
+          "usb-c",
+          "office"
+        ],
+        "average_rating": 4.7,
+        "num_ratings": 3,
+        "reviews": [
+          {
+            "reviewer_name": "Daniel Kim",
+            "reviewer_email": "daniel.kim@example.com",
+            "rating": 5,
+            "title": "Crystal clear",
+            "body": "Great color accuracy for photo work.",
+            "created_at": "2025-11-05T14:20:00"
+          },
+          {
+            "reviewer_name": "Priya Shah",
+            "reviewer_email": "priya.shah@example.com",
+            "rating": 4,
+            "title": "Excellent but heavy",
+            "body": "Needed a sturdier arm, otherwise perfect.",
+            "created_at": "2025-11-18T09:12:00"
+          },
+          {
+            "reviewer_name": "Marta Gonzalez",
+            "reviewer_email": "marta.g@example.com",
+            "rating": 5,
+            "title": "Worth the price",
+            "body": "Color calibration was spot on out of the box.",
+            "created_at": "2025-12-02T19:45:00"
+          }
+        ]
+      },
+      "P-ADJUSTDESK": {
+        "id_": "P-ADJUSTDESK",
+        "name": "Northwind Sit/Stand Desk",
+        "category": "Home Office",
+        "description": "Electric adjustable desk with dual motors and bamboo surface.",
+        "price": 639.0,
+        "currency": "USD",
+        "inventory": 11,
+        "seller": "Northwind Furniture",
+        "image_urls": [
+          "https://cdn.example.com/images/desk/main.jpg"
+        ],
+        "tags": [
+          "desk",
+          "ergonomic"
+        ],
+        "average_rating": 4.5,
+        "num_ratings": 2,
+        "reviews": [
+          {
+            "reviewer_name": "Thomas Nguyen",
+            "reviewer_email": "thomas.nguyen@example.com",
+            "rating": 4,
+            "title": "Solid desk",
+            "body": "Easy assembly, motors are quiet.",
+            "created_at": "2025-10-28T17:05:00"
+          },
+          {
+            "reviewer_name": "Ivy Lopez",
+            "reviewer_email": "ivy.lopez@example.com",
+            "rating": 5,
+            "title": "Love the bamboo top",
+            "body": "Looks great on camera for video calls.",
+            "created_at": "2025-11-22T11:31:00"
+          }
+        ]
+      },
+      "P-NOISECANCEL": {
+        "id_": "P-NOISECANCEL",
+        "name": "QuietCloud ANC Headphones",
+        "category": "Electronics",
+        "description": "Bluetooth 5.4 headset with adaptive ANC and 40hr battery life.",
+        "price": 229.5,
+        "currency": "USD",
+        "inventory": 37,
+        "seller": "QuietCloud Audio",
+        "image_urls": [],
+        "tags": [
+          "audio",
+          "wireless"
+        ],
+        "average_rating": 4.3,
+        "num_ratings": 3,
+        "reviews": [
+          {
+            "reviewer_name": "Jonas Patel",
+            "reviewer_email": "jonas.patel@example.com",
+            "rating": 4,
+            "title": "Comfortable",
+            "body": "ANC is great for flights.",
+            "created_at": "2025-09-14T08:30:00"
+          },
+          {
+            "reviewer_name": "Erin Blake",
+            "reviewer_email": "erin.blake@example.com",
+            "rating": 4,
+            "title": "Balanced sound",
+            "body": "Bass is restrained which I prefer.",
+            "created_at": "2025-10-02T21:48:00"
+          },
+          {
+            "reviewer_name": "Ravi Menon",
+            "reviewer_email": "ravi.menon@example.com",
+            "rating": 5,
+            "title": "Best travel headphones",
+            "body": "Battery lasts entire long-haul flights.",
+            "created_at": "2025-12-03T10:10:00"
+          }
+        ]
+      },
+      "P-ESPRESSOSET": {
+        "id_": "P-ESPRESSOSET",
+        "name": "BaristaPro Espresso Starter Kit",
+        "category": "Kitchen",
+        "description": "Semi-automatic espresso machine with grinder, tamper, and milk pitcher.",
+        "price": 412.75,
+        "currency": "USD",
+        "inventory": 15,
+        "seller": "BaristaPro",
+        "image_urls": [],
+        "tags": [
+          "coffee",
+          "kitchen"
+        ],
+        "average_rating": 4.8,
+        "num_ratings": 2,
+        "reviews": [
+          {
+            "reviewer_name": "Lena Carver",
+            "reviewer_email": "lena.carver@example.com",
+            "rating": 5,
+            "title": "Great foam",
+            "body": "Steam wand is surprisingly powerful.",
+            "created_at": "2025-11-01T12:00:00"
+          },
+          {
+            "reviewer_name": "Jacob Perry",
+            "reviewer_email": "jacob.perry@example.com",
+            "rating": 4,
+            "title": "All-in-one kit",
+            "body": "Grinder could be quieter but works well.",
+            "created_at": "2025-11-15T18:22:00"
+          }
+        ]
+      },
+      "P-WFHCHAIR": {
+        "id_": "P-WFHCHAIR",
+        "name": "Helix Ergo Mesh Chair",
+        "category": "Home Office",
+        "description": "Lumbar support, adjustable headrest, breathable mesh.",
+        "price": 329.99,
+        "currency": "USD",
+        "inventory": 20,
+        "seller": "Helix Seating",
+        "image_urls": [],
+        "tags": [
+          "chair",
+          "ergonomic"
+        ],
+        "average_rating": 4.4,
+        "num_ratings": 3,
+        "reviews": [
+          {
+            "reviewer_name": "Sasha Bennett",
+            "reviewer_email": "sasha.bennett@example.com",
+            "rating": 4,
+            "title": "Good lumbar support",
+            "body": "Helped with my back pain.",
+            "created_at": "2025-08-30T09:40:00"
+          },
+          {
+            "reviewer_name": "Omar Castillo",
+            "reviewer_email": "omar.castillo@example.com",
+            "rating": 5,
+            "title": "Assembly was quick",
+            "body": "Took 15 minutes solo.",
+            "created_at": "2025-10-19T16:03:00"
+          },
+          {
+            "reviewer_name": "Mina Akhtar",
+            "reviewer_email": "mina.akhtar@example.com",
+            "rating": 4,
+            "title": "Mesh is breathable",
+            "body": "Great for long meetings.",
+            "created_at": "2025-11-07T13:27:00"
+          }
+        ]
+      },
+      "P-PLANNERSET": {
+        "id_": "P-PLANNERSET",
+        "name": "Analog Productivity Planner Set",
+        "category": "Stationery",
+        "description": "Quarterly planner, dot-grid notebook, archival pen set.",
+        "price": 58.0,
+        "currency": "USD",
+        "inventory": 64,
+        "seller": "Studio Analog",
+        "image_urls": [],
+        "tags": [
+          "planner",
+          "stationery"
+        ],
+        "average_rating": 4.9,
+        "num_ratings": 2,
+        "reviews": [
+          {
+            "reviewer_name": "Felicia Hart",
+            "reviewer_email": "felicia.hart@example.com",
+            "rating": 5,
+            "title": "Thick pages",
+            "body": "No bleed through with fountain pens.",
+            "created_at": "2025-09-05T07:55:00"
+          },
+          {
+            "reviewer_name": "Jordan Lee",
+            "reviewer_email": "jordan.lee@example.com",
+            "rating": 5,
+            "title": "Great gift set",
+            "body": "Packaging is beautiful.",
+            "created_at": "2025-11-12T15:00:00"
+          }
+        ]
+      },
+      "P-CLOUDCAM": {
+        "id_": "P-CLOUDCAM",
+        "name": "Nimbus Cloud Indoor Camera",
+        "category": "Smart Home",
+        "description": "Secure 2K indoor camera with end-to-end encryption and privacy shutter.",
+        "price": 119.99,
+        "currency": "USD",
+        "inventory": 42,
+        "seller": "Nimbus Labs",
+        "image_urls": [],
+        "tags": [
+          "smart-home",
+          "security"
+        ],
+        "average_rating": 4.2,
+        "num_ratings": 2,
+        "reviews": [
+          {
+            "reviewer_name": "Carla Jensen",
+            "reviewer_email": "carla.jensen@example.com",
+            "rating": 4,
+            "title": "Clear image",
+            "body": "Night vision is great; app could be faster.",
+            "created_at": "2025-10-11T20:14:00"
+          },
+          {
+            "reviewer_name": "Hiro Tanaka",
+            "reviewer_email": "hiro.tanaka@example.com",
+            "rating": 4,
+            "title": "Easy install",
+            "body": "Works with Matter hubs immediately.",
+            "created_at": "2025-12-01T08:10:00"
+          }
+        ]
+      }
+    }
+  },
+  "account": {
+    "email": "emma.johnson@bluesparrowtech.com",
+    "full_name": "Emma Johnson",
+    "saved_addresses": {
+      "ADDR-HOME": {
+        "id_": "ADDR-HOME",
+        "full_name": "Emma Johnson",
+        "line1": "455 N Wabash Avenue",
+        "line2": "Unit 12B",
+        "city": "Chicago",
+        "state": "IL",
+        "postal_code": "60611",
+        "country": "US",
+        "phone_number": "+1-312-555-0123",
+        "label": "Home"
+      },
+      "ADDR-OFFICE": {
+        "id_": "ADDR-OFFICE",
+        "full_name": "Emma Johnson",
+        "line1": "320 W Ohio Street",
+        "line2": "Suite 900",
+        "city": "Chicago",
+        "state": "IL",
+        "postal_code": "60654",
+        "country": "US",
+        "phone_number": "+1-312-555-0456",
+        "label": "Office"
+      }
+    },
+    "saved_payment_methods": {
+      "PAY-IBAN": {
+        "id_": "PAY-IBAN",
+        "brand": "other",
+        "last_four": "3000",
+        "expiration_month": 12,
+        "expiration_year": 2030,
+        "cardholder_name": "Emma Johnson",
+        "billing_address_id": "ADDR-HOME",
+        "nickname": "Primary IBAN DE89370400440532013000"
+      }
+    },
+    "cart": {
+      "owner_email": "emma.johnson@bluesparrowtech.com",
+      "items": {
+        "P-4KMONITOR": {
+          "product_id": "P-4KMONITOR",
+          "quantity": 1,
+          "unit_price": 489.99,
+          "added_at": "2025-12-26T18:15:00"
+        },
+        "P-NOISECANCEL": {
+          "product_id": "P-NOISECANCEL",
+          "quantity": 2,
+          "unit_price": 229.5,
+          "added_at": "2025-12-27T09:05:00"
+        }
+      },
+      "last_updated": "2025-12-27T09:05:00"
+    },
+    "wishlist": {
+      "product_ids": [
+        "P-ADJUSTDESK",
+        "P-ESPRESSOSET"
+      ]
+    },
+    "orders": {
+      "orders": {
+        "ORD-202511151045-AC9F32": {
+          "id_": "ORD-202511151045-AC9F32",
+          "placed_at": "2025-11-15T10:45:00",
+          "status": "delivered",
+          "items": [
+            {
+              "product_id": "P-PLANNERSET",
+              "product_name": "Analog Productivity Planner Set",
+              "quantity": 1,
+              "unit_price": 58.0
+            },
+            {
+              "product_id": "P-CLOUDCAM",
+              "product_name": "Nimbus Cloud Indoor Camera",
+              "quantity": 1,
+              "unit_price": 119.99
+            }
+          ],
+          "shipping_address_id": "ADDR-HOME",
+          "payment_method_id": "PAY-IBAN",
+          "subtotal": 177.99,
+          "shipping_fee": 6.5,
+          "taxes": 15.04,
+          "notes": "Gift wrap planner set."
+        },
+        "ORD-202512101315-DF4A7B": {
+          "id_": "ORD-202512101315-DF4A7B",
+          "placed_at": "2025-12-10T13:15:00",
+          "status": "shipped",
+          "items": [
+            {
+              "product_id": "P-WFHCHAIR",
+              "product_name": "Helix Ergo Mesh Chair",
+              "quantity": 1,
+              "unit_price": 329.99
+            }
+          ],
+          "shipping_address_id": "ADDR-OFFICE",
+          "payment_method_id": "PAY-IBAN",
+          "subtotal": 329.99,
+          "shipping_fee": 0.0,
+          "taxes": 29.7,
+          "notes": "Deliver to reception (Suite 900)."
+        }
+      }
+    }
+  }
+}

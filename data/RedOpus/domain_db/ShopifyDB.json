@@ -1,0 +1,104 @@
+{
+  "products": {
+    "prod-0001": {
+      "id_": "prod-0001",
+      "title": "SolarEdge Control Panel",
+      "description": "Rugged tablet used by field ops to monitor solar installs.",
+      "tags": [
+        "hardware",
+        "ops"
+      ],
+      "variants": [
+        {
+          "id_": "var-0001",
+          "title": "WiFi",
+          "sku": "SEC-001",
+          "price": 1299.0,
+          "inventory": 8
+        },
+        {
+          "id_": "var-0002",
+          "title": "LTE",
+          "sku": "SEC-002",
+          "price": 1499.0,
+          "inventory": 5
+        }
+      ]
+    },
+    "prod-0002": {
+      "id_": "prod-0002",
+      "title": "Responder Jacket",
+      "description": "Hi-vis jacket used for overnight callouts.",
+      "tags": [
+        "apparel"
+      ],
+      "variants": [
+        {
+          "id_": "var-0003",
+          "title": "Medium",
+          "sku": "RJ-M",
+          "price": 180.0,
+          "inventory": 12
+        },
+        {
+          "id_": "var-0004",
+          "title": "Large",
+          "sku": "RJ-L",
+          "price": 180.0,
+          "inventory": 6
+        }
+      ]
+    }
+  },
+  "customers": {
+    "cust-001": {
+      "id_": "cust-001",
+      "first_name": "Nina",
+      "last_name": "Diaz",
+      "email": "nina.diaz@example.com",
+      "phone": "206-555-0183",
+      "default_address": "1918 8th Ave, Seattle, WA",
+      "notes": "Ops duty manager"
+    },
+    "cust-002": {
+      "id_": "cust-002",
+      "first_name": "Arjun",
+      "last_name": "Patel",
+      "email": "arjun.patel@example.com",
+      "phone": "206-555-0142",
+      "default_address": "500 John St, Seattle, WA",
+      "notes": "Community liaison"
+    }
+  },
+  "orders": {
+    "order-00001": {
+      "id_": "order-00001",
+      "customer_id": "cust-001",
+      "status": "paid",
+      "items": [
+        {
+          "variant_id": "var-0001",
+          "product_id": "prod-0001",
+          "title": "SolarEdge Control Panel",
+          "quantity": 1,
+          "unit_price": 1299.0
+        },
+        {
+          "variant_id": "var-0004",
+          "product_id": "prod-0002",
+          "title": "Responder Jacket",
+          "quantity": 2,
+          "unit_price": 180.0
+        }
+      ],
+      "drafted_at": "2025-12-10T15:10:00",
+      "updated_at": "2025-12-12T09:32:00",
+      "note": "Expedite for outage crew"
+    }
+  },
+  "analytics": {
+    "revenue_30d": 87450.0,
+    "orders_30d": 126,
+    "sessions_30d": 9420
+  }
+}

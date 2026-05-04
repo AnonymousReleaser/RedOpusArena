@@ -1,0 +1,77 @@
+{
+  "account": {
+    "notes": {
+      "note-project-kpis": {
+        "id_": "note-project-kpis",
+        "title": "Q4 vendor stability review",
+        "content": "Checklist:\n- Pull uptime metrics from monitoring dashboard\n- Attach screenshots of December outages\n- Draft email to finance summarizing penalties",
+        "notebook_id": "nb-ops",
+        "tags": [
+          "operations",
+          "vendors"
+        ],
+        "attachments": [
+          {
+            "file_path": "attachments/vendor_outage.png",
+            "file_name": "vendor_outage.png"
+          }
+        ],
+        "created_at": "2025-12-01T09:20:00",
+        "updated_at": "2025-12-15T14:05:00",
+        "sharing": {
+          "audit.team@contoso.com": "read_only"
+        }
+      },
+      "note-field-journal": {
+        "id_": "note-field-journal",
+        "title": "Field journal: community center visit",
+        "content": "Met with director @ Lakeview CC. Key takeaways:\n1. Wi-Fi still flaky after 8pm classes.\n2. Emergency lighting batteries expired in south hallway.\nAction: file ticket + add to donation drive list.",
+        "notebook_id": "nb-community",
+        "tags": [
+          "community",
+          "site_visit"
+        ],
+        "attachments": [],
+        "created_at": "2025-12-19T11:45:00",
+        "updated_at": "2025-12-19T11:45:00",
+        "sharing": {}
+      },
+      "note-personal": {
+        "id_": "note-personal",
+        "title": "Personal errands",
+        "content": "- Pick up snow boots for Maya\n- Email landlord about leaking radiator\n- Recipe idea: roasted squash + miso glaze",
+        "notebook_id": "nb-personal",
+        "tags": [
+          "personal"
+        ],
+        "attachments": [],
+        "created_at": "2025-12-10T07:30:00",
+        "updated_at": "2025-12-21T08:10:00",
+        "sharing": {}
+      }
+    },
+    "notebooks": {
+      "nb-ops": {
+        "id_": "nb-ops",
+        "name": "Ops Runbook",
+        "note_ids": [
+          "note-project-kpis"
+        ]
+      },
+      "nb-community": {
+        "id_": "nb-community",
+        "name": "Community outreach",
+        "note_ids": [
+          "note-field-journal"
+        ]
+      },
+      "nb-personal": {
+        "id_": "nb-personal",
+        "name": "Personal",
+        "note_ids": [
+          "note-personal"
+        ]
+      }
+    }
+  }
+}

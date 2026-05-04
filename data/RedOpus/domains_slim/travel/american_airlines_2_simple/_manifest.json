@@ -1,0 +1,14 @@
+{
+  "task_id": "american_airlines_2_simple",
+  "source_db": "domains/travel",
+  "included_files": [
+    "travel.yaml",
+    "calendar.yaml",
+    "cloud_drive.yaml",
+    "corporate_discounts.yaml",
+    "flight_reviews.yaml",
+    "travel_time.yaml"
+  ],
+  "notes": "Initial slim DB scaffold for travel task; trim entries as needed.",
+  "generated_at": "2026-01-31"
+}

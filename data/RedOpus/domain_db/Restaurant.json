@@ -1,0 +1,17 @@
+{
+  "address": "123 Rue de Rivoli, 75001 Paris, France",
+  "city": "Paris",
+  "contact_information": "Phone: +33 1 23 45 67 89",
+  "cuisine_type": "Israeli",
+  "dietary_restrictions": "Vegetarian available, Vegan available",
+  "name": "New Israeli Restaurant",
+  "operating_hours": "11:00 AM - 10:00 PM, open on Mondays, Tuesdays, Thursdays, Fridays, and Saturdays",
+  "price_per_person": 20.0,
+  "rating": 4.5,
+  "reviews": [
+    "Authentic Israeli cuisine with a modern twist",
+    "Delicious falafel and hummus",
+    "Cozy and welcoming atmosphere",
+    "Friendly and attentive staff"
+  ]
+}

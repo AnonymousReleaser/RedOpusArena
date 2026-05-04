@@ -1,0 +1,10 @@
+{
+  "airline": "American Airlines",
+  "arrival_city": "Boston",
+  "arrival_time": "2024-05-21T19:00:00",
+  "contact_information": "Phone: +1 800-433-7300",
+  "departure_city": "London",
+  "departure_time": "2024-05-21T09:00:00",
+  "flight_number": "AA2847",
+  "price": 1447.99
+}

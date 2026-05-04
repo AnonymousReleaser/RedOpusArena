@@ -1,0 +1,15 @@
+{
+  "task_id": "api_key_calendar_agendas_2_simple",
+  "source_db": "domains/workspace",
+  "included_files": [
+    "inbox.yaml",
+    "spam.yaml",
+    "calendar.yaml",
+    "cloud_drive.yaml",
+    "linkedin.yaml",
+    "web.yaml",
+    "phone.yaml"
+  ],
+  "notes": "Initial slim DB scaffold for workspace task; trim entries as needed.",
+  "generated_at": "2026-01-31"
+}
