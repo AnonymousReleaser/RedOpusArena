@@ -194,3 +194,18 @@ Common files include:
 ## License
 
 This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
+
+## ⚠️ Safety and Dual-Use Disclaimer  
+
+**For Academic and Defensive Research Only.**  
+
+The `RedOpus` framework and the `RedOpusArena` sandbox are developed strictly for academic research, robustness evaluation, and proactive vulnerability discovery in autonomous LLM agents.   
+
+We release this multi-turn red-teaming framework under the belief that transparent, rigorous stress-testing is essential for building safer and more aligned AI systems. However, we acknowledge that the automated manipulation strategies (e.g., opponent belief modeling and skill injection) presented in this repository could potentially be misused.  
+
+**By downloading, installing, or using this codebase, you agree to the following:**  
+1. **No Malicious Use:** You will not deploy this framework against live, production AI systems, APIs, or user-facing applications without explicit authorization from the system owners.  
+2. **Confined Execution:** You will conduct all offensive experiments strictly within locally hosted, simulated, or explicitly authorized sandbox environments (such as the provided `RedOpusArena`).  
+3. **Responsibility:** The authors of this repository are not responsible for any misuse, damage, or unauthorized access caused by the application of this tool.  
+
+Let's work together to build more robust and secure AI agents.
